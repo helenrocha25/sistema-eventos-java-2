@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Sistema de Cadastro de Eventos em Java
-
 ## 📌 Descrição
 Sistema desenvolvido em Java utilizando Programação Orientada a Objetos (POO), executado via console.
 
