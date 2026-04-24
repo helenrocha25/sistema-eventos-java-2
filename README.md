@@ -13,7 +13,7 @@ Sistema desenvolvido em Java utilizando Programação Orientada a Objetos (POO),
 
 ## 🛠 Tecnologias
 - Java
-- POO
+- Programação Orientada a Objetos
 
 ## ▶️ Como executar
 1. Abrir o projeto na IDE
