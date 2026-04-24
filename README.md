@@ -30,5 +30,5 @@ events.data
 ## 👩‍💻 Autora
 Helen Rocha
 =======
-# sistema-eventos-java
+# sistema-eventos-java-2
 >>>>>>> ae718cab580ca18ff928445d4244f39ec7b72bf2
